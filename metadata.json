@@ -1,0 +1,7 @@
+{
+  "name": "MedAssist AI",
+  "description": "A professional AI-powered medical assistant for doctors to discuss cases and view health news.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
